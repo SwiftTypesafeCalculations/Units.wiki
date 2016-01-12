@@ -51,5 +51,16 @@ None, it's a new feature that does not affect existing code; but it might be a g
 
 ## Alternatives considered
 
-Describe alternative approaches to addressing the same problem, and
-why you chose this approach instead.
+#### Marked parameters
+
+It would be possible to keep the parameters in the initializer (or function) and mark them with a keyword:
+`init(static dimensions: Int) {...`
+
+#### Different kind of braces
+
+Instead of grouping value parameters with type parameters, they could be separated:
+`class Test[Size: Int]<T>`
+
+#### Macros and preprocessors
+
+It is possible to generate distinct types using macros - but as there is no build-in support for those, this is quite cumbersome.
